@@ -1,0 +1,127 @@
+{
+  "@@locale": "en",
+  "appName": "Aapla Karagir",
+  "galleryTitle": "Component Gallery",
+  "gallerySubtitle": "Phase 1 (MVP) Design System — UI Preview",
+  "languageLabel": "Language",
+  "langMr": "मराठी",
+  "langHi": "हिन्दी",
+  "langEn": "English",
+  "accessibilityPreview": "Accessibility Preview",
+  "scale200Toggle": "200% text scale",
+  "width320Toggle": "320dp width frame",
+  "sectionColors": "1. Colour Tokens",
+  "sectionTypography": "2. Typography (Noto Sans)",
+  "sectionButtons": "3. Buttons (min 48dp target)",
+  "sectionInputs": "4. Text Field & OTP Boxes",
+  "sectionCategories": "5. Category Tiles (min 96dp)",
+  "sectionWorkerCard": "6. Worker Card & Badges",
+  "sectionStatusChips": "7. Profile Lifecycle States",
+  "sectionStepBar": "8. Step Progress Bar",
+  "sectionPermissionPrimer": "9. Just-in-Time Permission Primer",
+  "sectionStates": "10. List States",
+  "primaryAction": "Continue",
+  "secondaryAction": "Change location",
+  "accentAction": "Call worker",
+  "destructiveAction": "Delete account",
+  "loadingAction": "Saving draft…",
+  "disabledAction": "Not available",
+  "mobileLabel": "Mobile number",
+  "mobileHint": "Enter 10-digit number (starts 6–9)",
+  "mobileHelper": "You can use voice typing on your keyboard.",
+  "mobileError": "Enter a valid 10-digit mobile number starting with 6 to 9.",
+  "otpLabel": "6-digit OTP",
+  "otpErrorAttempts": "Wrong OTP. {count} attempts left.",
+  "@otpErrorAttempts": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "otpResendIn": "Resend OTP in {seconds}s",
+  "@otpResendIn": {
+    "placeholders": {
+      "seconds": { "type": "int" }
+    }
+  },
+  "catElectrical": "Electrical",
+  "catPlumbing": "Plumbing",
+  "catPainting": "Painting",
+  "catCarpentry": "Carpentry",
+  "catVehicle": "Vehicle",
+  "catOther": "Other",
+  "available": "Available",
+  "notAvailable": "Not available",
+  "distanceAboutKm": "About {km} km",
+  "@distanceAboutKm": {
+    "placeholders": {
+      "km": { "type": "String" }
+    }
+  },
+  "visitingChargeAmount": "Visit: ₹{amount}",
+  "@visitingChargeAmount": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "visitingChargeFree": "Visit: Free",
+  "experienceYears": "{years} yrs exp.",
+  "@experienceYears": {
+    "placeholders": {
+      "years": { "type": "int" }
+    }
+  },
+  "callButton": "Call",
+  "whatsappButton": "WhatsApp",
+  "viewProfile": "View profile",
+  "badgeNone": "Unverified",
+  "badgePhoneVerified": "Phone verified",
+  "badgeIdChecked": "ID checked",
+  "badgeDisclaimer": "Badge confirms identity checks only, not quality of work.",
+  "changeLocation": "Change",
+  "stepProgressLabel": "Step {current} of {total}",
+  "@stepProgressLabel": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "draftSaved": "Draft saved",
+  "statusDraft": "Draft",
+  "statusPending": "Pending review",
+  "statusChangesRequested": "Changes requested",
+  "statusApproved": "Approved",
+  "statusRejected": "Rejected",
+  "statusPaused": "Paused",
+  "statusSuspended": "Suspended",
+  "stateSkeleton": "Skeleton",
+  "stateEmpty": "Empty",
+  "stateError": "Error",
+  "stateOffline": "Offline",
+  "emptyTitle": "No workers found nearby",
+  "emptySubtitle": "Try increasing the search radius or picking another village.",
+  "emptyCta": "Widen search area",
+  "errorTitle": "Could not load workers",
+  "errorSubtitle": "Your network looks weak. Please try again.",
+  "retryButton": "Retry",
+  "offlineBanner": "You are offline. Showing saved categories.",
+  "locationPrimerTitle": "Why we need your location",
+  "locationPrimerBody": "We use your approximate location only to show nearby workers. You can also enter a PIN code or choose a village.",
+  "locationPrimerAllow": "Allow location",
+  "cameraPrimerTitle": "Why we need the camera",
+  "cameraPrimerBody": "Use the camera to add your profile photo or work photos. You can also pick from your gallery.",
+  "cameraPrimerAllow": "Open camera",
+  "notNow": "Not now",
+  "sampleWorkerName": "Ramesh Pawar",
+  "sampleWorkerService": "Electrician",
+  "sampleWorkerVillage": "Waluj, Chh. Sambhajinagar",
+  "sampleLocationLabel": "Waluj (431136)",
+  "bodySampleText": "Find trusted local electricians, plumbers, mechanics and more near your village in minutes.",
+  "mainActionHint": "Sticky bottom primary action (one per screen)",
+  "colorPrimary": "Primary",
+  "colorAccent": "Accent (dark text)",
+  "colorSuccess": "Success",
+  "colorError": "Error",
+  "colorBackground": "Background",
+  "colorSurface": "Surface",
+  "colorWarning": "Warning"
+}

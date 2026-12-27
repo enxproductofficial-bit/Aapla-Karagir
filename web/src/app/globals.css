@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: #faf8f5;
+  color: #1a1a1a;
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.ak-card {
+  @apply bg-ak-surface border border-ak-border rounded-card shadow-sm;
+}
+
+.ak-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-2.5 rounded-card bg-ak-primary text-white font-semibold hover:bg-ak-primary-dark transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ak-primary disabled:opacity-50;
+}
+
+.ak-btn-accent {
+  @apply inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-2.5 rounded-card bg-ak-accent text-ak-text font-semibold hover:brightness-95 transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ak-primary disabled:opacity-50;
+}
+
+.ak-btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-2.5 rounded-card bg-ak-surface border border-ak-primary text-ak-primary font-semibold hover:bg-ak-primary-tint transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ak-primary;
+}
+
+.ak-btn-danger {
+  @apply inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-2.5 rounded-card bg-ak-error text-white font-semibold hover:brightness-90 transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ak-error;
+}
+
+.ak-input {
+  @apply w-full min-h-[48px] px-3.5 py-2.5 rounded-card border border-[#8C857B] bg-white text-ak-text placeholder:text-ak-text-secondary focus:outline-none focus:ring-2 focus:ring-ak-primary focus:border-ak-primary;
+}

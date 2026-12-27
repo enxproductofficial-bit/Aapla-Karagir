@@ -1,0 +1,10 @@
+{
+  "name": "Aapla Karagir",
+  "short_name": "Aapla Karagir",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FAF8F5",
+  "theme_color": "#1B4F8A",
+  "description": "Local skilled-worker directory for villages and small towns in Maharashtra.",
+  "orientation": "portrait-primary"
+}
